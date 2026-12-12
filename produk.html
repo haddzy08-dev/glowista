@@ -1,0 +1,342 @@
+<!doctype html>
+<html lang="id">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Katalog Produk - Glowista</title>
+        <meta
+            name="description"
+            content="Yuk, cek koleksi lengkap skincare, makeup, body care, dan hair care di Glowista."
+        />
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+        <link
+            href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap"
+            rel="stylesheet"
+        />
+        <link
+            rel="stylesheet"
+            href="https://cdn.jsdelivr.net/npm/lenis@1.1.20/dist/lenis.css"
+        />
+        <link rel="stylesheet" href="css/style.css" />
+    </head>
+    <body>
+        <!-- Header & Navigasi -->
+        <header id="site-header" class="site-header">
+            <nav class="navbar" aria-label="Navigasi Utama">
+                <button
+                    type="button"
+                    id="nav-toggle"
+                    class="nav-toggle"
+                    aria-label="Buka menu navigasi"
+                    aria-expanded="false"
+                >
+                    &#9776;
+                </button>
+                <ul id="nav-menu" class="nav-menu">
+                    <li>
+                        <a
+                            href="index.html"
+                            class="nav-link"
+                            aria-label="Beranda"
+                            title="Beranda"
+                        >
+                            <span class="nav-icon" aria-hidden="true">
+                                <svg
+                                    width="18"
+                                    height="18"
+                                    viewBox="0 0 24 24"
+                                    fill="none"
+                                    stroke="currentColor"
+                                    stroke-width="2"
+                                    stroke-linecap="round"
+                                    stroke-linejoin="round"
+                                >
+                                    <path
+                                        d="M3 9.5L12 3l9 6.5V20a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1V9.5z"
+                                    ></path>
+                                </svg>
+                            </span>
+                            <span class="nav-label">Beranda</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a
+                            href="produk.html"
+                            class="nav-link active"
+                            aria-label="Produk"
+                            title="Produk"
+                        >
+                            <span class="nav-icon" aria-hidden="true">
+                                <svg
+                                    width="18"
+                                    height="18"
+                                    viewBox="0 0 24 24"
+                                    fill="none"
+                                    stroke="currentColor"
+                                    stroke-width="2"
+                                    stroke-linecap="round"
+                                    stroke-linejoin="round"
+                                >
+                                    <path
+                                        d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"
+                                    ></path>
+                                    <line x1="3" y1="6" x2="21" y2="6"></line>
+                                    <path d="M16 10a4 4 0 0 1-8 0"></path>
+                                </svg>
+                            </span>
+                            <span class="nav-label">Produk</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a
+                            href="keranjang.html"
+                            class="nav-link nav-link-cart"
+                            aria-label="Keranjang"
+                            title="Keranjang"
+                        >
+                            <span class="nav-icon" aria-hidden="true">
+                                <svg
+                                    width="18"
+                                    height="18"
+                                    viewBox="0 0 24 24"
+                                    fill="none"
+                                    stroke="currentColor"
+                                    stroke-width="2"
+                                    stroke-linecap="round"
+                                    stroke-linejoin="round"
+                                >
+                                    <circle cx="9" cy="21" r="1"></circle>
+                                    <circle cx="20" cy="21" r="1"></circle>
+                                    <path
+                                        d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"
+                                    ></path>
+                                </svg>
+                            </span>
+                            <span class="nav-label">Keranjang</span>
+                            <span id="cart-badge" class="cart-badge">0</span>
+                        </a>
+                    </li>
+                </ul>
+            </nav>
+        </header>
+
+        <main>
+            <!-- Banner Halaman -->
+            <section class="page-banner">
+                <div class="container">
+                    <h1>Yuk, cek koleksi terbaru</h1>
+                    <p>
+                        Cari produk incaranmu, pilih kategori, atau urutkan
+                        harga biar belanja makin gampang.
+                    </p>
+                </div>
+            </section>
+
+            <!-- Toolbar & Katalog Produk -->
+            <section class="section">
+                <div class="container">
+                    <div class="catalog-controls">
+                        <div class="search-box">
+                            <label for="search-input" class="sr-only"
+                                >Cari nama produk</label
+                            >
+                            <span class="search-icon" aria-hidden="true">
+                                <svg
+                                    width="18"
+                                    height="18"
+                                    viewBox="0 0 24 24"
+                                    fill="none"
+                                    stroke="currentColor"
+                                    stroke-width="2"
+                                    stroke-linecap="round"
+                                    stroke-linejoin="round"
+                                >
+                                    <circle cx="11" cy="11" r="8"></circle>
+                                    <line
+                                        x1="21"
+                                        y1="21"
+                                        x2="16.65"
+                                        y2="16.65"
+                                    ></line>
+                                </svg>
+                            </span>
+                            <input
+                                type="search"
+                                id="search-input"
+                                class="form-control"
+                                placeholder="Cari produk, misal serum atau lip tint..."
+                            />
+                        </div>
+
+                        <div
+                            class="category-filters"
+                            role="group"
+                            aria-label="Filter kategori produk"
+                        >
+                            <button
+                                type="button"
+                                class="filter-btn active"
+                                data-category="Semua"
+                            >
+                                Semua
+                            </button>
+                            <button
+                                type="button"
+                                class="filter-btn"
+                                data-category="Skincare"
+                            >
+                                Skincare
+                            </button>
+                            <button
+                                type="button"
+                                class="filter-btn"
+                                data-category="Makeup"
+                            >
+                                Makeup
+                            </button>
+                            <button
+                                type="button"
+                                class="filter-btn"
+                                data-category="Body Care"
+                            >
+                                Body Care
+                            </button>
+                            <button
+                                type="button"
+                                class="filter-btn"
+                                data-category="Hair Care"
+                            >
+                                Hair Care
+                            </button>
+                        </div>
+
+                        <div class="sort-box">
+                            <label for="sort-select" class="sr-only"
+                                >Urutkan harga produk</label
+                            >
+                            <select id="sort-select" class="form-control">
+                                <option value="default">Urutan Default</option>
+                                <option value="termurah">Harga Termurah</option>
+                                <option value="termahal">Harga Termahal</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div id="product-catalog" class="product-grid"></div>
+                </div>
+            </section>
+        </main>
+
+        <!-- Footer -->
+        <footer class="site-footer">
+            <div class="container">
+                <div class="footer-grid">
+                    <div class="footer-brand">
+                        <h3>Glowista</h3>
+                        <p>
+                            Toko kosmetik online dengan pilihan skincare,
+                            makeup, body care, dan hair care lembut untuk
+                            menemani rutinitas harianmu.
+                        </p>
+                    </div>
+                    <div class="footer-col footer-contact">
+                        <h4>Kontak</h4>
+                        <ul class="contact-links">
+                            <li>
+                                <a
+                                    href="mailto:haddzy08@gmail.com"
+                                    class="contact-link"
+                                    aria-label="Email haddzy08@gmail.com"
+                                    title="haddzy08@gmail.com"
+                                >
+                                    <span
+                                        class="contact-icon"
+                                        aria-hidden="true"
+                                    >
+                                        <img
+                                            src="https://upload.wikimedia.org/wikipedia/commons/e/ec/Circle-icons-mail.svg"
+                                            alt=""
+                                            width="18"
+                                            height="18"
+                                            referrerpolicy="no-referrer"
+                                        />
+                                    </span>
+                                    <span>Email</span>
+                                </a>
+                            </li>
+                            <li>
+                                <a
+                                    href="https://wa.me/6283179176732?s=t"
+                                    target="_blank"
+                                    rel="noopener noreferrer"
+                                    class="contact-link"
+                                    aria-label="WhatsApp Glowista"
+                                >
+                                    <span
+                                        class="contact-icon"
+                                        aria-hidden="true"
+                                    >
+                                        <img
+                                            src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg"
+                                            alt=""
+                                            width="18"
+                                            height="18"
+                                            referrerpolicy="no-referrer"
+                                        />
+                                    </span>
+                                    <span>WhatsApp</span>
+                                </a>
+                            </li>
+                            <li>
+                                <a
+                                    href="https://www.instagram.com/haddkun_____?cnvx=MWc0Mzk3aW5xaWpvNQ=="
+                                    target="_blank"
+                                    rel="noopener noreferrer"
+                                    class="contact-link"
+                                    aria-label="Instagram @haddkun_____"
+                                >
+                                    <span
+                                        class="contact-icon"
+                                        aria-hidden="true"
+                                    >
+                                        <img
+                                            src="https://upload.wikimedia.org/wikipedia/commons/9/95/Instagram_logo_2022.svg"
+                                            alt=""
+                                            width="18"
+                                            height="18"
+                                            referrerpolicy="no-referrer"
+                                        />
+                                    </span>
+                                    <span>Instagram</span>
+                                </a>
+                            </li>
+                        </ul>
+                        <p class="footer-hours">
+                            Setiap hari, 09.00 - 21.00 WIB
+                        </p>
+                    </div>
+                </div>
+                <div class="footer-bottom">
+                    <span>&copy; 2026 Glowista. All rights reserved.</span>
+                    <a href="admin.html" class="footer-admin-link">Admin</a>
+                </div>
+            </div>
+        </footer>
+
+        <!-- Toast Notifikasi -->
+        <div
+            id="toast"
+            class="toast-notif"
+            role="status"
+            aria-live="polite"
+        ></div>
+
+        <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+        <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.7/dist/gsap.min.js"></script>
+        <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.7/dist/ScrollTrigger.min.js"></script>
+        <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.20/dist/lenis.min.js"></script>
+        <script src="js/data.js"></script>
+        <script src="js/script.js"></script>
+    </body>
+</html>
