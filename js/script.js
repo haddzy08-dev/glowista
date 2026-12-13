@@ -1,5 +1,12 @@
 // Inisialisasi data produk ke LocalStorage saat pertama kali dibuka
 function inisialisasiProduk() {
+    // versi beda, pakai data awal lagi
+    if (localStorage.getItem('versiData') !== VERSI_DATA) {
+        localStorage.setItem('produk', JSON.stringify(dataProdukAwal));
+        localStorage.setItem('versiData', VERSI_DATA);
+        return;
+    }
+
     var tersimpan = localStorage.getItem('produk');
     if (tersimpan === null) {
         localStorage.setItem('produk', JSON.stringify(dataProdukAwal));

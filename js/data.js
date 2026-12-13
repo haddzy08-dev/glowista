@@ -1,3 +1,6 @@
+// naikkan angka ini tiap data produk diubah
+var VERSI_DATA = '2';
+
 // Helper fallback untuk membuat ilustrasi SVG produk jika koneksi gambar gagal
 function buatGambarProduk(label, tipe) {
     var ikon = '';
