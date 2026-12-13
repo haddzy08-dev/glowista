@@ -63,7 +63,7 @@ var dataProdukAwal = [
     },
     {
         id: 3,
-        nama: 'Tabir Surya SPF 50',
+        nama: 'Sunscreen SPF 50',
         kategori: 'Skincare',
         harga: 75000,
         stok: 18,
